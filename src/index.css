@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  margin: 0;
+}
+/* Optional: ensure light background by default */
+html, body {
+  height: 100%;
+  background: #f9fafb; /* Tailwind gray-50 */
+  color: #111827;      /* gray-900 */
+}
+
+.input {
+  @apply h-10 w-full rounded-md border border-gray-200 bg-white px-3 text-sm focus:ring-2 focus:ring-blue-400 focus:border-blue-500;
+}
+
+@keyframes spinner-fade {
+  0%   { opacity: 1; }
+  100% { opacity: 0.15; }
+}
+.spinner-bar {
+  animation: spinner-fade 1.2s linear infinite;
+  transform-origin: center;
+}

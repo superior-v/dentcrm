@@ -1,0 +1,24 @@
+{
+  "projects": {
+    "default": "jayadentalclinic-177f9"
+  },
+  "targets": {
+    "jayadentalclinic-177f9": {
+      "hosting": {
+        "jayadental-in": [
+          "jayadental.in"
+        ],
+        "admin-jayadental-in": [
+          "admin.jayadental.in"
+        ],
+        "jayadental-landing": [
+          "jayadental-landing"
+        ],
+        "jayadentalclinic-177f9": [
+          "jayadentalclinic-177f9"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

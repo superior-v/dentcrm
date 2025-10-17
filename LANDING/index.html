@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jaya Dental Clinic — Gentle, honest dental care in West Mambalam</title>
+  <meta name="description" content="Jaya Dental Clinic — Gentle, honest dental care in West Mambalam. Walk-ins welcome. Call 98840 65060 or 044-24716155." />
+
+  <!-- Google Fonts (regular/medium only) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Remix Icon (single icon font) -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN ≥ 3.4 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Theme tokens
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#111827',
+            secondary: '#6b7280'
+          },
+          borderRadius: {
+            none: '0',
+            sm: '4px',
+            DEFAULT: '8px',
+            md: '12px',
+            lg: '16px',
+            xl: '20px',
+            '2xl': '24px',
+            '3xl': '32px',
+            full: '9999px',
+            button: '8px'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Minimal CSS scaffold (no drop shadows) -->
+  <style>
+    :root{--primary-rgb:17,24,39}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial;}
+    .heading{font-family:'Inter Tight',Inter,ui-sans-serif,system-ui;}
+    .ri{vertical-align:-0.125em}
+    input[type=number]::-webkit-outer-spin-button,
+    input[type=number]::-webkit-inner-spin-button{ -webkit-appearance: none; margin: 0; }
+    input[type=number]{ -moz-appearance: textfield; }
+    .focus-ring:focus{ outline: none; box-shadow:0 0 0 3px rgba(var(--primary-rgb),.28); }
+    a:focus-visible{ outline:none; box-shadow:0 0 0 3px rgba(var(--primary-rgb),.3); border-radius:8px }
+    .touch-target{ min-height:48px; }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800 antialiased">
+  <!-- Global Header (sticky, light) -->
+  <header class="sticky top-0 z-50 border-b border-gray-100 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/70">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <a href="#home" class="flex items-center gap-3">
+        <img src="logo.png" alt="Jaya Dental Clinic Logo" class="w-9 h-9">
+        <div class="leading-tight">
+          <div class="heading text-lg font-medium">Jaya Dental Clinic</div>
+          <div class="text-xs text-secondary">West Mambalam, Chennai</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-gray-600">
+        <a href="#about" class="hover:text-primary">About</a>
+        <a href="#treatments" class="hover:text-primary">Treatments</a>
+        <a href="#contact" class="hover:text-primary">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="tel:+919884065060" class="touch-target inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-button bg-primary text-white text-sm font-medium hover:bg-primary/90" aria-label="Call 98840 65060">
+          <i class="ri-phone-fill text-base"></i>
+          <span class="hidden sm:inline">Call</span>
+        </a>
+        <a href="https://wa.me/919884065060?text=Hi%2C%20I%27d%20like%20an%20appointment%20today%20at%20..." target="_blank" rel="noopener" class="touch-target inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-button bg-primary hover:bg-primary/90 text-white text-sm font-medium" aria-label="WhatsApp">
+          <i class="ri-whatsapp-fill text-base"></i>
+          <span class="hidden sm:inline">WhatsApp</span>
+        </a>
+        <a href="#contact" class="touch-target inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-button border border-gray-200 text-sm font-medium hover:border-primary/50 hover:text-primary" aria-label="View directions">
+          <i class="ri-route-fill"></i>
+          <span class="hidden sm:inline">Directions</span>
+        </a>
+      </div>
+    </div>
+    <!-- Trust microline -->
+    <div class="border-t border-gray-100 bg-gray-50/80">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 py-2 text-xs text-gray-600 flex items-center gap-2">
+        <i class="ri-shield-check-line text-primary"></i>
+        <span>Dr. K. Rama Lakshmi, B.D.S. (Reg. No. 3929)</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile sticky action bar -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-gray-200">
+    <div class="max-w-[1200px] mx-auto px-3 py-2 grid grid-cols-3 gap-2">
+      <a href="tel:+919884065060" class="touch-target flex items-center justify-center gap-2 rounded-lg bg-primary text-white font-medium py-2"><i class="ri-phone-fill"></i><span>Call</span></a>
+      <a href="https://wa.me/919884065060?text=Hi%2C%20I%27d%20like%20an%20appointment%20today%20at%20..." target="_blank" rel="noopener" class="touch-target flex items-center justify-center gap-2 rounded-lg bg-primary hover:bg-primary/90 text-white font-medium py-2"><i class="ri-whatsapp-fill"></i><span>WhatsApp</span></a>
+      <a href="#contact" class="touch-target flex items-center justify-center gap-2 rounded-lg bg-white border border-gray-200 font-medium py-2"><i class="ri-route-fill text-primary"></i><span>Directions</span></a>
+    </div>
+  </div>
+
+  <main id="home" class="relative overflow-hidden pb-20 md:pb-0">
+    <!-- Subtle background dots -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_1px_1px,rgba(2,6,23,0.03)_1px,transparent_0)] [background-size:20px_20px]"></div>
+
+    <!-- Hero -->
+    <section class="relative">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 pt-10 sm:pt-14 lg:pt-20 pb-12 lg:pb-20 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-6 order-2 lg:order-1">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-xs mb-4"><i class="ri-map-pin-2-fill"></i> West Mambalam</div>
+          <h1 class="heading text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-slate-900">Total dental care in your neighbourhood</h1>
+          <p class="mt-4 text-lg text-gray-600">Convenient daily hours — walk-ins welcome.</p>
+
+          <div class="mt-6 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
+            <a href="tel:+919884065060" class="inline-flex justify-center items-center gap-2 rounded-button bg-primary text-white px-5 py-3 font-medium hover:bg-primary/90 w-full sm:w-auto"><i class="ri-phone-fill"></i> Call now</a>
+            <a href="https://wa.me/919884065060?text=Hi%2C%20I%27d%20like%20an%20appointment%20today%20at%20..." target="_blank" rel="noopener" class="inline-flex justify-center items-center gap-2 rounded-button bg-primary hover:bg-primary/90 text-white px-5 py-3 font-medium w-full sm:w-auto"><i class="ri-whatsapp-fill"></i> WhatsApp</a>
+            <a href="#contact" class="inline-flex justify-center items-center gap-2 rounded-button border border-gray-200 px-5 py-3 font-medium hover:border-primary/60 hover:text-primary w-full sm:w-auto"><i class="ri-route-fill"></i> Get directions</a>
+          </div>
+
+          <div class="mt-6 rounded-2xl border border-gray-200 bg-white p-4 text-sm text-gray-600">
+            <div class="flex flex-wrap items-center gap-2"><i class="ri-time-line text-primary"></i>
+              <span class="font-medium">B.D.S. | Reg. 3929</span>
+              <span class="text-gray-300">•</span>
+              <span>Mon–Sat <span class="font-medium">10:00–12:30</span> & <span class="font-medium">4:30–8:30</span></span>
+              <span class="text-gray-300">•</span>
+              <span>Sunday: By appointment (some signage shows closed—please call to confirm)</span>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-6 order-1 lg:order-2">
+          <img src="hero.png" alt="Dentist caring for a patient" class="w-full aspect-[4/3] object-cover rounded-lg" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About the Doctor -->
+    <section id="about" class="relative py-12 sm:py-16 lg:py-20">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+          <div class="md:col-span-1">
+            <!-- Placeholder image (replace with real photo when ready) -->
+            <img src="profile.png" alt="Doctor photo" class="w-full aspect-[4/5] object-cover rounded-lg" loading="lazy">
+          </div>
+          <div class="md:col-span-2 self-center">
+            <div class="max-w-2xl">
+              <div class="inline-flex items-center gap-2 text-xs text-primary uppercase tracking-wide"><i class="ri-user-heart-line"></i> About the Doctor</div>
+              <h2 class="heading text-2xl sm:text-3xl font-medium mt-2">Dr. K. Rama Lakshmi, B.D.S.</h2>
+              <p class="mt-3 text-gray-600 leading-relaxed">Dr. Rama Lakshmi practices conservative, painless dentistry. Options and costs are explained clearly before treatment so you can make confident decisions.</p>
+              <dl class="mt-4 text-gray-700 grid sm:grid-cols-2 gap-y-2">
+                <div class="flex items-center gap-2"><i class="ri-bear-smile-line text-primary"></i> <span>Reg. No. 3929</span></div>
+                <div class="flex items-center gap-2"><i class="ri-translate-2 text-primary"></i> <span>Languages: English, Tamil</span></div>
+                <div class="flex items-center gap-2"><i class="ri-medal-line text-primary"></i> <span>Years in practice: 25 </span></div>
+                <div class="flex items-center gap-2"><i class="ri-team-line text-primary"></i> <span>Memberships: TBD</span></div>
+              </dl>
+              <div class="mt-6">
+                <a href="#contact" class="inline-flex items-center gap-2 rounded-button bg-primary text-white px-5 py-3 font-medium hover:bg-primary/90"><i class="ri-calendar-check-line"></i> Book consultation</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Treatments (minimal, no heavy cards) -->
+    <section id="treatments" class="relative py-12 sm:py-16 lg:py-20 bg-slate-50">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-3xl mx-auto">
+          <div class="inline-flex items-center gap-2 text-xs text-primary uppercase tracking-wide"><i class="ri-scissors-cut-line"></i> Treatments</div>
+          <h2 class="heading text-3xl sm:text-4xl font-medium mt-2">Complete Dental Care, All in One Place</h2>
+          <p class="mt-3 text-gray-600">Comfort-focused care with clear options and transparent guidance.</p>
+        </div>
+
+        <!-- Improved responsive cards: equal height, bullet points, soft hover -->
+        <div class="mt-10 grid gap-4 sm:gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Card template -->
+          <div class="rounded-xl border border-gray-200 bg-white p-5 flex flex-col transition-colors hover:border-primary/40 hover:bg-primary/5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 text-primary inline-flex items-center justify-center"><i class="ri-shield-check-line"></i></span>
+              <h3 class="text-lg font-medium">Check-ups & Cleaning</h3>
+            </div>
+            <ul class="mt-3 text-gray-600 space-y-1">
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Comprehensive exam</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Professional cleaning</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Sensitivity tips</li>
+            </ul>
+            <a href="#contact" class="mt-auto pt-4 inline-flex items-center gap-2 text-primary font-medium">Book Consultation <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+
+          <div class="rounded-xl border border-gray-200 bg-white p-5 flex flex-col transition-colors hover:border-primary/40 hover:bg-primary/5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 text-primary inline-flex items-center justify-center"><i class="ri-hearts-line"></i></span>
+              <h3 class="text-lg font-medium">Fillings (Tooth-coloured)</h3>
+            </div>
+            <ul class="mt-3 text-gray-600 space-y-1">
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Mercury-free</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Natural appearance</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Long-lasting</li>
+            </ul>
+            <a href="#contact" class="mt-auto pt-4 inline-flex items-center gap-2 text-primary font-medium">Book Consultation <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+
+          <div class="rounded-xl border border-gray-200 bg-white p-5 flex flex-col transition-colors hover:border-primary/40 hover:bg-primary/5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 text-primary inline-flex items-center justify-center"><i class="ri-mental-health-line"></i></span>
+              <h3 class="text-lg font-medium">Root Canal (Pain Relief)</h3>
+            </div>
+            <ul class="mt-3 text-gray-600 space-y-1">
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Infection removal & sealing</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Preserves natural tooth</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Comfort-focused anaesthesia</li>
+            </ul>
+            <a href="#contact" class="mt-auto pt-4 inline-flex items-center gap-2 text-primary font-medium">Book Consultation <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+
+          <div class="rounded-xl border border-gray-200 bg-white p-5 flex flex-col transition-colors hover:border-primary/40 hover:bg-primary/5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 text-primary inline-flex items-center justify-center"><i class="ri-vip-crown-line"></i></span>
+              <h3 class="text-lg font-medium">Crowns & Bridges</h3>
+            </div>
+            <ul class="mt-3 text-gray-600 space-y-1">
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Ceramic/zirconia</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Restores strength & shape</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> After-care guidance</li>
+            </ul>
+            <a href="#contact" class="mt-auto pt-4 inline-flex items-center gap-2 text-primary font-medium">Book Consultation <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+
+          <div class="rounded-xl border border-gray-200 bg-white p-5 flex flex-col transition-colors hover:border-primary/40 hover:bg-primary/5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 text-primary inline-flex items-center justify-center"><i class="ri-ancient-gate-line"></i></span>
+              <h3 class="text-lg font-medium">Dental Implants</h3>
+            </div>
+            <ul class="mt-3 text-gray-600 space-y-1">
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Single/multiple teeth</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Stable chewing</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Helps preserve jaw bone</li>
+            </ul>
+            <a href="#contact" class="mt-auto pt-4 inline-flex items-center gap-2 text-primary font-medium">Book Consultation <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+
+          <div class="rounded-xl border border-gray-200 bg-white p-5 flex flex-col transition-colors hover:border-primary/40 hover:bg-primary/5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 text-primary inline-flex items-center justify-center"><i class="ri-user-smile-line"></i></span>
+              <h3 class="text-lg font-medium">Dentures & Replacements</h3>
+            </div>
+            <ul class="mt-3 text-gray-600 space-y-1">
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Precise fit</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Adjustments & relining</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Care advice</li>
+            </ul>
+            <a href="#contact" class="mt-auto pt-4 inline-flex items-center gap-2 text-primary font-medium">Book Consultation <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+
+          <div class="rounded-xl border border-gray-200 bg-white p-5 flex flex-col transition-colors hover:border-primary/40 hover:bg-primary/5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 text-primary inline-flex items-center justify-center"><i class="ri-flashlight-line"></i></span>
+              <h3 class="text-lg font-medium">Laser Dentistry</h3>
+            </div>
+            <ul class="mt-3 text-gray-600 space-y-1">
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Minimally invasive</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Reduced bleeding</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Gum contouring/ulcers*</li>
+            </ul>
+            <div class="mt-1 text-xs text-gray-500">*Suitability after exam.</div>
+            <a href="#contact" class="pt-2 inline-flex items-center gap-2 text-primary font-medium">Book Consultation <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+
+          <div class="rounded-xl border border-gray-200 bg-white p-5 flex flex-col transition-colors hover:border-primary/40 hover:bg-primary/5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 text-primary inline-flex items-center justify-center"><i class="ri-scan-line"></i></span>
+              <h3 class="text-lg font-medium">Intraoral Scanner</h3>
+            </div>
+            <ul class="mt-3 text-gray-600 space-y-1">
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Accurate 3D models</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Better fit for restorations</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Faster turnaround</li>
+            </ul>
+            <a href="#contact" class="mt-auto pt-4 inline-flex items-center gap-2 text-primary font-medium">Book Consultation <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+
+          <div class="rounded-xl border border-gray-200 bg-white p-5 flex flex-col transition-colors hover:border-primary/40 hover:bg-primary/5">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 text-primary inline-flex items-center justify-center"><i class="ri-bear-smile-line"></i></span>
+              <h3 class="text-lg font-medium">Kids’ Dentistry</h3>
+            </div>
+            <ul class="mt-3 text-gray-600 space-y-1">
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Fluoride & sealants</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Gentle cavity care</li>
+              <li class="flex items-start gap-2"><i class="ri-check-line text-primary mt-0.5"></i> Parent guidance</li>
+            </ul>
+            <a href="#contact" class="mt-auto pt-4 inline-flex items-center gap-2 text-primary font-medium">Book Consultation <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Appointments (clean + symmetrical) -->
+    <section id="contact" class="relative py-12 sm:py-16 lg:py-20">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 class="heading text-3xl font-medium">Contact & Appointments</h2>
+          <p class="mt-2 text-gray-600">Call, message, or find us on the map. Walk-ins are welcome during regular hours.</p>
+        </div>
+        <div class="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: Map + Address -->
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl overflow-hidden border border-gray-200">
+              <iframe title="Map to Jaya Dental Clinic" src="https://www.google.com/maps?q=21%2C+Aryagowda+Rd%2C+AGS+Colony%2C+Ramakrishnapuram%2C+West+Mambalam%2C+Chennai%2C+Tamil+Nadu+600033&output=embed" class="w-full aspect-[4/3]" loading="lazy"></iframe>
+            </div>
+            <div class="mt-4 flex flex-wrap items-center gap-3 text-gray-700">
+              <i class="ri-map-pin-2-fill text-primary"></i>
+              <span>21, Aryagowda Rd, AGS Colony, Ramakrishnapuram, West Mambalam, Chennai, Tamil Nadu 600033</span>
+              <a class="inline-flex items-center gap-1 text-primary font-medium" href="https://maps.google.com/?q=21%2C+Aryagowda+Rd%2C+AGS+Colony%2C+Ramakrishnapuram%2C+West+Mambalam%2C+Chennai%2C+Tamil+Nadu+600033" target="_blank" rel="noopener"><i class="ri-route-fill"></i> Open in Google Maps</a>
+            </div>
+            
+          </div>
+
+          <!-- Right: Symmetrical info column -->
+          <div class="lg:col-span-6 grid gap-6">
+            <!-- Quick actions (buttons) -->
+            <div class="rounded-2xl border border-gray-200 p-6">
+              <div class="text-gray-800 font-medium">Quick actions</div>
+              <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="tel:+919884065060" class="touch-target inline-flex items-center justify-center gap-2 rounded-lg bg-primary text-white px-4 py-3 font-medium hover:bg-primary/90" aria-label="Call 98840 65060"><i class="ri-phone-fill"></i> <span class="whitespace-nowrap">98840 65060</span></a>
+                <a href="tel:+914424716155" class="touch-target inline-flex items-center justify-center gap-2 rounded-lg bg-primary text-white px-4 py-3 font-medium hover:bg-primary/90" aria-label="Call 044-24716155"><i class="ri-phone-fill"></i> <span class="whitespace-nowrap">044-24716155</span></a>
+                <a href="https://wa.me/919884065060?text=Hi%2C%20I%27d%20like%20an%20appointment%20today%20at%20..." target="_blank" rel="noopener" class="touch-target inline-flex items-center justify-center gap-2 rounded-lg bg-primary hover:bg-primary/90 text-white px-4 py-3 font-medium sm:col-span-2" aria-label="WhatsApp us"><i class="ri-whatsapp-fill"></i> WhatsApp us</a>
+                <a href="https://maps.google.com/?q=21%2C+Aryagowda+Rd%2C+AGS+Colony%2C+Ramakrishnapuram%2C+West+Mambalam%2C+Chennai%2C+Tamil+Nadu+600033" target="_blank" rel="noopener" class="touch-target inline-flex items-center justify-center gap-2 rounded-lg bg-white border border-gray-200 px-4 py-3 font-medium hover:border-primary/60 hover:text-primary sm:col-span-2" aria-label="View directions"><i class="ri-route-fill"></i> View directions</a>
+              </div>
+            </div>
+
+            <!-- Hours & Notes combined -->
+            <div class="rounded-2xl border border-gray-200 p-6">
+              <div class="text-gray-800 font-medium">Clinic hours</div>
+              <dl class="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 text-sm">
+                <dt class="text-secondary">Mon–Sat</dt><dd class="font-medium">10:00–12:30 & 4:30–8:30</dd>
+                <dt class="text-secondary">Sunday</dt><dd class="font-medium">By Appointment Only</dd>
+              </dl>
+              <div class="mt-4 flex items-start gap-3 text-gray-700">
+                <i class="ri-door-open-line text-primary text-xl"></i>
+                <p>Walk-ins welcome during regular hours. Most days have short waiting times. Some signage shows Sunday closed — please call to confirm.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (stronger, dark for contrast) -->
+  <footer class="border-t border-slate-800 bg-slate-900 text-slate-100">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3">
+            <img src="footerlogo.png" alt="Jaya Dental Clinic Logo" class="w-9 h-9">
+            <div>
+              <div class="heading text-xl font-medium">Jaya Dental Clinic</div>
+              <div class="text-slate-300">21, Aryagowda Rd, AGS Colony, Ramakrishnapuram, West Mambalam, Chennai, Tamil Nadu 600033</div>
+            </div>
+          </div>
+          <div class="mt-3 space-y-1">
+            <div>Phone: <a class="text-white/90 underline underline-offset-4" href="tel:+919884065060">98840 65060</a> · <a class="text-white/90 underline underline-offset-4" href="tel:+914424716155">044-24716155</a></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="font-medium">Hours</div>
+          <ul class="mt-3 space-y-1 text-slate-300">
+            <li>Mon–Sat: 10:00–12:30 & 4:30–8:30</li>
+            <li>Sunday: By appointment (call to confirm)</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="font-medium">Links</div>
+          <ul class="mt-3 space-y-2 text-slate-300">
+            <li><a href="#treatments" class="hover:text-white">Treatments</a></li>
+            <li><a href="#about" class="hover:text-white">About</a></li>
+            <li><a href="#contact" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="font-medium">Policies</div>
+          <ul class="mt-3 space-y-2 text-slate-300">
+            <li><a href="terms.html" class="hover:text-white">Terms</a></li>
+            <li><a href="privacy.html" class="hover:text-white">Privacy</a></li>
+            <li><a href="refund.html" class="hover:text-white">Refund</a></li>
+            <li><a href="shipment-delivery.html" class="hover:text-white">Shipment & Delivery</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-slate-800 text-sm text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <p>© <span id="year"></span> Jaya Dental Clinic. All rights reserved.</p>
+        <p>All instruments are autoclaved and pouched. We store only information you send us and never share with third parties.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Small helper scripts -->
+  <script>
+    // Update year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Prefill WhatsApp with current day/time window for convenience
+    const waLinks = document.querySelectorAll('a[href*="wa.me/919884065060"]');
+    const now = new Date();
+    const pad = (n)=> String(n).padStart(2,'0');
+    const msg = encodeURIComponent(`Hi, I'd like an appointment today at ${pad(now.getHours())}:${pad(now.getMinutes())}.`);
+    waLinks.forEach(a=>{ try{ const u=new URL(a.href); u.searchParams.set('text', msg); a.href=u.toString(); }catch(e){} });
+  </script>
+</body>
+</html>
